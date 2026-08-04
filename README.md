@@ -42,13 +42,12 @@ Dự đoán biến `target` (nhị phân):
 ## 5.Kết quả
 
 
-| Model | Accuracy | Precision | Recall | F1-score | ROC-AUC |
-|---|---|---|---|---|---|
-| Naive (luôn dự đoán Tăng) | | | | | |
-| Logistic Regression (L1) | | | | | |
-| Logistic Regression (L2) | | | | | |
-| XGBoost | | | | | |
-
+| Model | Accuracy | Precision | Recall | F1 | ROC AUC |
+|:------|---------:|----------:|-------:|---:|--------:|
+| Naive (luôn dự đoán Tăng) | 0.4762 | 0.4762 | 1.0000 | 0.6452 | 0.5000 |
+| Logistic Regression (L1) | 0.4788 | 0.4597 | 0.5389 | 0.4962 | 0.4619 |
+| Logistic Regression (L2) | 0.4603 | 0.4434 | 0.5222 | 0.4796 | 0.4605 |
+| XGBoost | 0.5106 | 0.4855 | 0.4667 | 0.4759 | 0.5218 |
 
 
 ## 6.Hạn chế
