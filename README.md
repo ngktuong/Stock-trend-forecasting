@@ -58,6 +58,6 @@ Dự đoán biến `target` (nhị phân):
 
 
 
-## Công nghệ sử dụng
+## 7.Công cụ sử dụng
 
 `Python` · `pandas` · `numpy` · `yfinance` · `scikit-learn` · `XGBoost` · `matplotlib`
